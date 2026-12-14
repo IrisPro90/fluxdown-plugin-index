@@ -1,0 +1,30 @@
+{
+  "pluginId": "ancho5515@smart-range",
+  "version": "0.2.2",
+  "sequence": 44,
+  "contentHash": "sha256:187b6572c522888e5b82eb353c6b00cf6c631332c0801fa66a8cb8fee3f8137d",
+  "minAppVersion": "0.6.14",
+  "name": "Smart Range / 智能分段",
+  "description": "Opt-in HTTP Range verification and learning. 手动授权、自动学习、失败回退。",
+  "author": "Ancho5515",
+  "homepage": "https://github.com/Ancho5515/fluxdown-plugin-smart-range",
+  "mirrors": [
+    "https://github.com/Ancho5515/fluxdown-plugin-smart-range/releases/download/v0.2.2/ancho5515%40smart-range-0.2.2.fxplug"
+  ],
+  "publishTime": "2026-12-13T15:41:05.000Z",
+  "yanked": "none",
+  "tags": [
+    "interceptor",
+    "http",
+    "range",
+    "download",
+    "accelerator"
+  ],
+  "permissions": [
+    "intercept",
+    "tasks"
+  ],
+  "networkHosts": [],
+  "sigScheme": "none",
+  "sigstoreBundleRef": ""
+}
