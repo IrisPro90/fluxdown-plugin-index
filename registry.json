@@ -52,6 +52,11 @@
       "id": "g9wp@filename-sanitizer",
       "repo": "g9wp/FluxFnameSan",
       "tags": ["filename", "sanitizer"]
+    },
+    {
+      "id": "ancho5515@smart-range",
+      "repo": "Ancho5515/fluxdown-plugin-smart-range",
+      "tags": ["interceptor", "http", "range", "download", "accelerator"]
     }
   ]
 }
