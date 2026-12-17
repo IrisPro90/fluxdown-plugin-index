@@ -1,7 +1,7 @@
 {
   "indexId": "252c2b9e-c113-42d2-b1b5-3bf8bdb01866",
-  "sequence": 46,
-  "updated": "2026-12-17T14:18:07.000Z",
+  "sequence": 47,
+  "updated": "2026-12-17T14:35:15.000Z",
   "entries": [
     {
       "pluginId": "fluxdown@ytdlp",
@@ -1262,6 +1262,32 @@
         "https://github.com/g9wp/FluxFnameSan/releases/download/v0.3.0/g9wp%40filename-sanitizer-0.3.0.fxplug"
       ],
       "publishTime": "2026-12-17T14:18:07.000Z",
+      "yanked": "none",
+      "tags": [
+        "filename",
+        "sanitizer"
+      ],
+      "permissions": [
+        "intercept"
+      ],
+      "networkHosts": [],
+      "sigScheme": "none",
+      "sigstoreBundleRef": ""
+    },
+    {
+      "pluginId": "g9wp@filename-sanitizer",
+      "version": "0.4.0",
+      "sequence": 47,
+      "contentHash": "sha256:febfb1fcc7b2b2021275f1651924746673a63edf162a2ae1d69fec08d7c6ab84",
+      "minAppVersion": "0.6.10",
+      "name": "文件名净化器",
+      "description": "下载开始前按可配置规则净化文件名：全角替换非法字符、自定义首尾截断、Windows 保留名与首尾点/空格处理。",
+      "author": "g9wp",
+      "homepage": "https://github.com/g9wp/FluxFnameSan",
+      "mirrors": [
+        "https://github.com/g9wp/FluxFnameSan/releases/download/v0.4.0/g9wp%40filename-sanitizer-0.4.0.fxplug"
+      ],
+      "publishTime": "2026-12-17T14:35:15.000Z",
       "yanked": "none",
       "tags": [
         "filename",
