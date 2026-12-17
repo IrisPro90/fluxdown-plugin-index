@@ -1,0 +1,26 @@
+{
+  "pluginId": "g9wp@filename-sanitizer",
+  "version": "0.3.0",
+  "sequence": 46,
+  "contentHash": "sha256:86f495a43fd2edc77451983fcef1613b5ab1bb9b5db298d7fd68538ebbae4658",
+  "minAppVersion": "0.6.10",
+  "name": "文件名净化器",
+  "description": "下载开始前按可配置规则净化文件名：全角替换非法字符、自定义首尾截断、Windows 保留名与首尾点/空格处理。",
+  "author": "g9wp",
+  "homepage": "https://github.com/g9wp/FluxFnameSan",
+  "mirrors": [
+    "https://github.com/g9wp/FluxFnameSan/releases/download/v0.3.0/g9wp%40filename-sanitizer-0.3.0.fxplug"
+  ],
+  "publishTime": "2026-12-17T14:18:07.000Z",
+  "yanked": "none",
+  "tags": [
+    "filename",
+    "sanitizer"
+  ],
+  "permissions": [
+    "intercept"
+  ],
+  "networkHosts": [],
+  "sigScheme": "none",
+  "sigstoreBundleRef": ""
+}
