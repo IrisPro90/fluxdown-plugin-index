@@ -1,0 +1,31 @@
+{
+  "pluginId": "fluxdown@github-helper",
+  "version": "0.2.1",
+  "sequence": 48,
+  "contentHash": "sha256:bbf2371c04576275891b76e814bd02ed5338cd91e9cef8d303fe2f59db61f8ae",
+  "minAppVersion": "0.6.0",
+  "name": "GitHub 仓库检索与加速",
+  "description": "输入关键词搜索 GitHub 仓库，或粘贴仓库地址（https、git@、ssh、owner/repo）自动切到仓库详情，列出全部 Release 与资产，一键交给 FluxDown 下载；可配置多个下载前缀，单个前缀超过 5 秒无响应自动换下一个。注意：本插件与 GitHub 加速类插件会争用同一批 github.com URL，只能启用其中一个。",
+  "author": "xxscsp",
+  "homepage": "https://github.com/xxscsp/github-helper",
+  "mirrors": [
+    "https://github.com/xxscsp/github-helper/releases/download/v0.2.1/github-helper-0.2.1.fxplug"
+  ],
+  "publishTime": "2026-12-17T15:53:13.000Z",
+  "yanked": "none",
+  "tags": [
+    "resolver",
+    "github",
+    "accelerator",
+    "mirror",
+    "download",
+    "search"
+  ],
+  "permissions": [
+    "tasks",
+    "background"
+  ],
+  "networkHosts": [],
+  "sigScheme": "none",
+  "sigstoreBundleRef": ""
+}
