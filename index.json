@@ -1,7 +1,7 @@
 {
   "indexId": "252c2b9e-c113-42d2-b1b5-3bf8bdb01866",
-  "sequence": 48,
-  "updated": "2026-12-17T15:53:13.000Z",
+  "sequence": 49,
+  "updated": "2026-12-18T13:54:45.000Z",
   "entries": [
     {
       "pluginId": "fluxdown@ytdlp",
@@ -1314,6 +1314,37 @@
         "https://github.com/xxscsp/github-helper/releases/download/v0.2.1/github-helper-0.2.1.fxplug"
       ],
       "publishTime": "2026-12-17T15:53:13.000Z",
+      "yanked": "none",
+      "tags": [
+        "resolver",
+        "github",
+        "accelerator",
+        "mirror",
+        "download",
+        "search"
+      ],
+      "permissions": [
+        "tasks",
+        "background"
+      ],
+      "networkHosts": [],
+      "sigScheme": "none",
+      "sigstoreBundleRef": ""
+    },
+    {
+      "pluginId": "fluxdown@github-helper",
+      "version": "0.2.2",
+      "sequence": 49,
+      "contentHash": "sha256:deba60269c235ffcf366c4d6d923965462d175fa7cf04ee9d9238aaa5e5baadd",
+      "minAppVersion": "0.6.0",
+      "name": "GitHub 仓库检索与加速",
+      "description": "输入关键词搜索 GitHub 仓库，或粘贴仓库地址（https、git@、ssh、owner/repo）自动切到仓库详情，列出全部 Release 与资产，一键交给 FluxDown 下载；在「设置」页维护下载前缀（可添加/删除、测速后按延迟排序），单个前缀超过 5 秒无响应自动换下一个。注意：本插件与 GitHub 加速类插件会争用同一批 github.com URL，只能启用其中一个。",
+      "author": "xxscsp",
+      "homepage": "https://github.com/xxscsp/github-helper",
+      "mirrors": [
+        "https://github.com/xxscsp/github-helper/releases/download/v0.2.2/github-helper-0.2.2.fxplug"
+      ],
+      "publishTime": "2026-12-18T13:54:45.000Z",
       "yanked": "none",
       "tags": [
         "resolver",
