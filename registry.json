@@ -34,6 +34,11 @@
       "tags": ["resolver", "huggingface", "mirror", "download", "accelerator"]
     },
     {
+      "id": "fluxdown@github-helper",
+      "repo": "xxscsp/github-helper",
+      "tags": ["resolver", "github", "accelerator", "mirror", "download", "search"]
+    },
+    {
       "id": "community@m3u8-pro",
       "repo": "Ouyangyouzi/fluxdown-m3u8-pro",
       "tags": ["resolver", "hls", "m3u8", "video", "filename", "quality"]
