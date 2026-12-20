@@ -31,7 +31,13 @@
         "ffmpeg"
       ],
       "sigScheme": "none",
-      "sigstoreBundleRef": ""
+      "sigstoreBundleRef": "",
+      "localizations": {
+        "ru": {
+          "name": "Универсальный загрузчик yt-dlp",
+          "description": "Использует компонент yt-dlp для получения прямых ссылок на видео с YouTube, Bilibili, Niconico, Twitch, Vimeo, Dailymotion, SoundCloud и AcFun. Поддерживает выбор качества и cookies для входа."
+        }
+      }
     },
     {
       "pluginId": "fluxdown@github-accel",
@@ -59,7 +65,13 @@
       ],
       "permissions": [],
       "sigScheme": "none",
-      "sigstoreBundleRef": ""
+      "sigstoreBundleRef": "",
+      "localizations": {
+        "ru": {
+          "name": "Ускорение GitHub",
+          "description": "Проверяет зеркала файлов GitHub и выбирает самое быстрое доступное. При сбое автоматически использует прямое соединение. Поддерживает собственные зеркала и закрепление источника."
+        }
+      }
     },
     {
       "pluginId": "myderr@quark-share",
@@ -266,7 +278,13 @@
         "pageScripts"
       ],
       "sigScheme": "none",
-      "sigstoreBundleRef": ""
+      "sigstoreBundleRef": "",
+      "localizations": {
+        "ru": {
+          "name": "Прямые ссылки с учётной записью",
+          "description": "Преобразует ссылки на файлы Baidu, 115, Quark, 123, Lanzou, Bilibili, Pixiv и CNKI в прямые ссылки для скачивания с использованием учётной записи, открытой в браузере."
+        }
+      }
     },
     {
       "pluginId": "musicdl@musicdl",
@@ -295,7 +313,13 @@
       ],
       "networkHosts": [],
       "sigScheme": "none",
-      "sigstoreBundleRef": ""
+      "sigstoreBundleRef": "",
+      "localizations": {
+        "ru": {
+          "name": "Загрузка музыки",
+          "description": "Ищет песни и скачивает их по ссылкам с NetEase, QQ Music, Kugou и Kuwo. Источники аудио предоставляет jbsou.cn."
+        }
+      }
     },
     {
       "pluginId": "fluxdown@youtube-down",
@@ -501,7 +525,13 @@
       ],
       "networkHosts": [],
       "sigScheme": "none",
-      "sigstoreBundleRef": ""
+      "sigstoreBundleRef": "",
+      "localizations": {
+        "ru": {
+          "name": "Загрузка видео Bilibili",
+          "description": "Разбирает ссылки на аниме и обычные видео Bilibili, поддерживает подписки на сериалы и авторов, выбор качества DASH и вход по QR-коду."
+        }
+      }
     },
     {
       "pluginId": "fluxdown@anime-archive",
@@ -528,7 +558,13 @@
       ],
       "networkHosts": [],
       "sigScheme": "none",
-      "sigstoreBundleRef": ""
+      "sigstoreBundleRef": "",
+      "localizations": {
+        "ru": {
+          "name": "Архив аниме",
+          "description": "Собирает распознанные серии аниме в одну папку по названию для всех сезонов."
+        }
+      }
     },
     {
       "pluginId": "gulanthys@bilibili-bangumi",
@@ -611,7 +647,13 @@
       "permissions": [],
       "networkHosts": [],
       "sigScheme": "none",
-      "sigstoreBundleRef": ""
+      "sigstoreBundleRef": "",
+      "localizations": {
+        "ru": {
+          "name": "Ускорение Hugging Face",
+          "description": "Проверяет зеркала Hugging Face и перенаправляет загрузки моделей, наборов данных и пространств на доступное зеркало. При сбое возвращается к прямому соединению."
+        }
+      }
     },
     {
       "pluginId": "community@m3u8-pro",
@@ -639,7 +681,13 @@
       "permissions": [],
       "networkHosts": [],
       "sigScheme": "none",
-      "sigstoreBundleRef": ""
+      "sigstoreBundleRef": "",
+      "localizations": {
+        "ru": {
+          "name": "Загрузчик M3U8 Pro",
+          "description": "Передаёт плейлисты M3U8 в движок FluxDown, предлагает выбор качества, дополняет Referer и User-Agent, распознаёт отдельные аудиодорожки, AES-128 и прямые эфиры."
+        }
+      }
     },
     {
       "pluginId": "gulanthys@anime-archive",
@@ -753,7 +801,13 @@
       ],
       "networkHosts": [],
       "sigScheme": "none",
-      "sigstoreBundleRef": ""
+      "sigstoreBundleRef": "",
+      "localizations": {
+        "ru": {
+          "name": "Общие ссылки Quark",
+          "description": "Позволяет просматривать общие папки Quark, переносить выбранные файлы в свой аккаунт и получать временные прямые ссылки. После загрузки временные файлы удаляются."
+        }
+      }
     },
     {
       "pluginId": "gulanthys@anime-archive",
@@ -837,7 +891,13 @@
       ],
       "networkHosts": [],
       "sigScheme": "none",
-      "sigstoreBundleRef": ""
+      "sigstoreBundleRef": "",
+      "localizations": {
+        "ru": {
+          "name": "Сортировка файлов",
+          "description": "Распределяет загруженные файлы по папкам встроенных категорий FluxDown с учётом их фактического содержимого."
+        }
+      }
     },
     {
       "pluginId": "gulanthys@fluxdown-douyin",
@@ -868,7 +928,13 @@
       ],
       "networkHosts": [],
       "sigScheme": "none",
-      "sigstoreBundleRef": ""
+      "sigstoreBundleRef": "",
+      "localizations": {
+        "ru": {
+          "name": "Загрузка с Douyin",
+          "description": "Скачивает публичные видео, публикации с изображениями, подборки, аудио и субтитры Douyin. Поддерживает запись прямых эфиров. Для некоторых функций нужен новый демон FluxDown или локальный FFmpeg."
+        }
+      }
     },
     {
       "pluginId": "gulanthys@bilibili-bangumi",
@@ -1099,7 +1165,13 @@
         "i3.hdslb.com"
       ],
       "sigScheme": "none",
-      "sigstoreBundleRef": ""
+      "sigstoreBundleRef": "",
+      "localizations": {
+        "ru": {
+          "name": "Bilibili",
+          "description": "Загрузка видео и сериалов Bilibili, а также поддержка подписок в FluxDown."
+        }
+      }
     },
     {
       "pluginId": "m3u8-resolver@cocolight",
@@ -1134,7 +1206,13 @@
       ],
       "networkHosts": [],
       "sigScheme": "none",
-      "sigstoreBundleRef": ""
+      "sigstoreBundleRef": "",
+      "localizations": {
+        "ru": {
+          "name": "Поиск и разбор M3U8",
+          "description": "Находит HLS и DASH в плеере или по прямой ссылке, выбирает качество и дополняет заголовки запросов. Поддерживает загрузку серий, вход на сайты и подписки."
+        }
+      }
     },
     {
       "pluginId": "fluxdown@youtube-down",
@@ -1218,7 +1296,13 @@
       ],
       "networkHosts": [],
       "sigScheme": "none",
-      "sigstoreBundleRef": ""
+      "sigstoreBundleRef": "",
+      "localizations": {
+        "ru": {
+          "name": "Smart Range / Умная сегментация",
+          "description": "Проверяет поддержку HTTP Range по запросу, запоминает результаты и возвращается к обычной загрузке при ошибке."
+        }
+      }
     },
     {
       "pluginId": "fluxdown@youtube-down",
@@ -1246,7 +1330,13 @@
         "browserRules"
       ],
       "sigScheme": "none",
-      "sigstoreBundleRef": ""
+      "sigstoreBundleRef": "",
+      "localizations": {
+        "ru": {
+          "name": "Загрузка с YouTube",
+          "description": "Разбирает ссылки на видео, Shorts, записи трансляций и плейлисты YouTube без внешнего yt-dlp. Поддерживает выбор качества и объединение аудио с видео. Расширение браузера добавляет кнопку загрузки."
+        }
+      }
     },
     {
       "pluginId": "g9wp@filename-sanitizer",
@@ -1298,7 +1388,13 @@
       ],
       "networkHosts": [],
       "sigScheme": "none",
-      "sigstoreBundleRef": ""
+      "sigstoreBundleRef": "",
+      "localizations": {
+        "ru": {
+          "name": "Очистка имён файлов",
+          "description": "Перед загрузкой исправляет имена файлов по заданным правилам. Поддерживает замену запрещённых символов, сокращение длинных имён и обработку зарезервированных имён Windows."
+        }
+      }
     },
     {
       "pluginId": "fluxdown@github-helper",
@@ -1360,7 +1456,13 @@
       ],
       "networkHosts": [],
       "sigScheme": "none",
-      "sigstoreBundleRef": ""
+      "sigstoreBundleRef": "",
+      "localizations": {
+        "ru": {
+          "name": "Поиск и загрузка из GitHub",
+          "description": "Ищет репозитории GitHub по ключевым словам или адресу, показывает релизы и их файлы и передаёт их в FluxDown. Поддерживает проверку и настройку префиксов загрузки."
+        }
+      }
     }
   ]
 }

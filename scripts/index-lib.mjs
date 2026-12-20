@@ -40,7 +40,10 @@ export function loadCatalog(root) {
   // Snapshots published before the author registry existed have no registry.json: nothing is registered there.
   const registry = existsSync(join(root, REGISTRY_PATH))
     ? parse(readFileSync(join(root, REGISTRY_PATH)), REGISTRY_PATH) : { plugins: [] };
-  return { shards, payloads, state, index, registry };
+  const cardsPath = "card-localizations.json";
+  const cardLocalizations = existsSync(join(root, cardsPath))
+    ? parse(readFileSync(join(root, cardsPath)), cardsPath) : {};
+  return { shards, payloads, state, index, registry, cardLocalizations };
 }
 
 export const REGISTRY_PATH = "registry.json";
@@ -151,7 +154,10 @@ export function safeMirror(value) {
 }
 
 export function generatedDocuments(catalog) {
-  const entries = [...catalog.shards.values()].sort((a, b) => a.sequence - b.sequence);
+  const entries = [...catalog.shards.values()].sort((a, b) => a.sequence - b.sequence).map((entry) => {
+    const card = catalog.cardLocalizations?.[entry.pluginId];
+    return card?.version === entry.version ? { ...entry, localizations: card.localizations } : entry;
+  });
   const sequence = entries.reduce((max, entry) => Math.max(max, entry.sequence), 0);
   const updated = entries.map((e) => e.publishTime).filter((t) => typeof t === "string" && t).sort().pop()
     || "1970-01-01T00:00:00.000Z";
@@ -163,6 +169,34 @@ export function generatedDocuments(catalog) {
 
 export function validateCatalog(catalog, { checkIndex = true } = {}) {
   const errors = validateRegistry(catalog.registry);
+  const cards = catalog.cardLocalizations ?? {};
+  if (!cards || typeof cards !== "object" || Array.isArray(cards)) {
+    errors.push("card-localizations.json 须为对象");
+  } else {
+    for (const [id, card] of Object.entries(cards)) {
+      if (!card || typeof card !== "object" || Array.isArray(card)
+        || Object.keys(card).some((key) => !["version", "localizations"].includes(key))
+        || !catalog.shards.has(`plugins/${id}/${card.version}.json`)) {
+        errors.push(`card-localizations.json: ${id} 须对应已发布版本`);
+        continue;
+      }
+      const translations = card.localizations;
+      if (!translations || typeof translations !== "object" || Array.isArray(translations)
+        || !Object.keys(translations).length) {
+        errors.push(`card-localizations.json: ${id} 缺少翻译`);
+        continue;
+      }
+      for (const [locale, text] of Object.entries(translations)) {
+        if (!/^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$/.test(locale)
+          || !text || typeof text !== "object" || Array.isArray(text)
+          || Object.keys(text).some((key) => !["name", "description"].includes(key))
+          || !Object.values(text).length
+          || Object.values(text).some((value) => typeof value !== "string" || !value.trim() || value.length > 2000)) {
+          errors.push(`card-localizations.json: ${id}/${locale} 翻译非法`);
+        }
+      }
+    }
+  }
   const seen = new Set();
   for (const [path, entry] of catalog.shards) {
     if (!entry || typeof entry !== "object" || Array.isArray(entry)) {
