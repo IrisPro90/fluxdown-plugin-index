@@ -104,6 +104,21 @@ The index never re-implements the client's rules. They live in FluxDown's `packa
 3. The job runs the offline tests and admission, re-admits the newest listing of every plugin (rejections open an issue — published bytes stay, the author must release), then pushes to `main`.
 4. `validate.yml` fails if the vendored file differs from its npm release, so it cannot be edited by hand.
 
+### Translated marketplace cards
+
+`card-localizations.json` contains optional names and descriptions keyed by
+plugin identity and published version. The generator adds them to the
+corresponding index entry without changing package bytes, hashes, or historical
+shards. When a new version is published, review its description and update the
+version in this file before carrying the translation forward. Run
+`node scripts/generate.mjs` and `node scripts/validate.mjs` after edits.
+
+`translations/ru-settings.json` contains proposed Russian setting
+localizations for the listed versions. Plugin authors can copy each entry's
+`settings.<key>.ru` into the corresponding manifest field's
+`localizations.ru` and publish a new version. These proposals do not modify
+existing packages or custom script views.
+
 ### Generated shard fields
 
 | Field | Source |
