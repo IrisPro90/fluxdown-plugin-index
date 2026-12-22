@@ -1,7 +1,7 @@
 {
   "indexId": "252c2b9e-c113-42d2-b1b5-3bf8bdb01866",
-  "sequence": 50,
-  "updated": "2026-12-22T07:48:26.000Z",
+  "sequence": 51,
+  "updated": "2026-12-22T08:08:33.000Z",
   "entries": [
     {
       "pluginId": "fluxdown@ytdlp",
@@ -1477,6 +1477,32 @@
         "https://github.com/GSJNZH/fluxdown-eo-cdn-proxy/releases/download/v1.0.0/zz-eo-cdn-proxy%40fluxdown-resolver-1.0.0.fxplug"
       ],
       "publishTime": "2026-12-22T07:48:26.000Z",
+      "yanked": "none",
+      "tags": [
+        "resolver",
+        "proxy",
+        "cdn",
+        "edgeone",
+        "download"
+      ],
+      "permissions": [],
+      "networkHosts": [],
+      "sigScheme": "none",
+      "sigstoreBundleRef": ""
+    },
+    {
+      "pluginId": "zz-eo-cdn-proxy@fluxdown-resolver",
+      "version": "1.0.1",
+      "sequence": 51,
+      "contentHash": "sha256:704d82c6dfed386f7ec7259fb50dfc6b8c8327700982ab543e322829dd7701f1",
+      "name": "EdgeOne CDN 链接代理",
+      "description": "当下载链接命中劫持链接列表时，改写为带 HMAC-SHA256 短期 token 的 EdgeOne CDN 代理链接。",
+      "author": "GSJNZH",
+      "homepage": "https://github.com/GSJNZH/fluxdown-eo-cdn-proxy",
+      "mirrors": [
+        "https://github.com/GSJNZH/fluxdown-eo-cdn-proxy/releases/download/v1.0.1/zz-eo-cdn-proxy%40fluxdown-resolver-1.0.1.fxplug"
+      ],
+      "publishTime": "2026-12-22T08:08:33.000Z",
       "yanked": "none",
       "tags": [
         "resolver",
