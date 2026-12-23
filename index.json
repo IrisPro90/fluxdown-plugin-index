@@ -1,7 +1,7 @@
 {
   "indexId": "252c2b9e-c113-42d2-b1b5-3bf8bdb01866",
-  "sequence": 53,
-  "updated": "2026-12-22T13:42:58.000Z",
+  "sequence": 54,
+  "updated": "2026-12-23T10:18:08.000Z",
   "entries": [
     {
       "pluginId": "fluxdown@ytdlp",
@@ -1556,6 +1556,39 @@
         "https://github.com/libingtong/fluxdown-duwai/releases/download/v0.1.1/duwai%40baidu-pan-0.1.1.fxplug"
       ],
       "publishTime": "2026-12-22T13:42:58.000Z",
+      "yanked": "none",
+      "tags": [
+        "resolver",
+        "netdisk",
+        "baidu",
+        "baidupan",
+        "cloud-drive",
+        "share",
+        "subscription",
+        "nas"
+      ],
+      "permissions": [
+        "auth",
+        "tasks"
+      ],
+      "networkHosts": [],
+      "sigScheme": "none",
+      "sigstoreBundleRef": ""
+    },
+    {
+      "pluginId": "duwai@baidu-pan",
+      "version": "0.1.2",
+      "sequence": 54,
+      "contentHash": "sha256:eb7c2fab2ca67d5f4664b304e2ddad29ce8168fb26c3bd735f796b6306f96178",
+      "minAppVersion": "0.6.10",
+      "name": "百度网盘",
+      "description": "用百度网盘 App 扫码登录，把网盘里的文件或文件夹交给 FluxDown 多线程下载。",
+      "author": "libingtong",
+      "homepage": "https://github.com/libingtong/fluxdown-duwai",
+      "mirrors": [
+        "https://github.com/libingtong/fluxdown-duwai/releases/download/v0.1.2/duwai%40baidu-pan-0.1.2.fxplug"
+      ],
+      "publishTime": "2026-12-23T10:18:08.000Z",
       "yanked": "none",
       "tags": [
         "resolver",
