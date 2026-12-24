@@ -1,0 +1,33 @@
+{
+  "pluginId": "duwai@baidu-pan",
+  "version": "0.1.3",
+  "sequence": 56,
+  "contentHash": "sha256:f7fe20be466a86381ab90c4d6c2250998e6b4eb566b63bb303b5e6c728b27647",
+  "minAppVersion": "0.6.10",
+  "name": "百度网盘",
+  "description": "用百度网盘 App 扫码登录，即可把网盘里的文件或文件夹交给 FluxDown 多线程下载。本扩展基于群晖 NAS 协议，开通群晖 NAS 会员（79 元/年）即可享受高速（不限速）下载。安装后请在 FluxDown 左侧活动栏打开「百度网盘」面板使用（扫码登录、浏览、转存、订阅均在此），以免找不到入口。",
+  "author": "libingtong",
+  "homepage": "https://github.com/libingtong/fluxdown-duwai",
+  "mirrors": [
+    "https://github.com/libingtong/fluxdown-duwai/releases/download/v0.1.3/duwai%40baidu-pan-0.1.3.fxplug"
+  ],
+  "publishTime": "2026-12-24T01:55:53.000Z",
+  "yanked": "none",
+  "tags": [
+    "resolver",
+    "netdisk",
+    "baidu",
+    "baidupan",
+    "cloud-drive",
+    "share",
+    "subscription",
+    "nas"
+  ],
+  "permissions": [
+    "auth",
+    "tasks"
+  ],
+  "networkHosts": [],
+  "sigScheme": "none",
+  "sigstoreBundleRef": ""
+}

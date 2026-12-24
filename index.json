@@ -1,7 +1,7 @@
 {
   "indexId": "252c2b9e-c113-42d2-b1b5-3bf8bdb01866",
-  "sequence": 54,
-  "updated": "2026-12-23T10:18:08.000Z",
+  "sequence": 56,
+  "updated": "2026-12-24T02:09:02.000Z",
   "entries": [
     {
       "pluginId": "fluxdown@ytdlp",
@@ -1589,6 +1589,70 @@
         "https://github.com/libingtong/fluxdown-duwai/releases/download/v0.1.2/duwai%40baidu-pan-0.1.2.fxplug"
       ],
       "publishTime": "2026-12-23T10:18:08.000Z",
+      "yanked": "none",
+      "tags": [
+        "resolver",
+        "netdisk",
+        "baidu",
+        "baidupan",
+        "cloud-drive",
+        "share",
+        "subscription",
+        "nas"
+      ],
+      "permissions": [
+        "auth",
+        "tasks"
+      ],
+      "networkHosts": [],
+      "sigScheme": "none",
+      "sigstoreBundleRef": ""
+    },
+    {
+      "pluginId": "fluxdown@github-helper",
+      "version": "0.2.3",
+      "sequence": 55,
+      "contentHash": "sha256:2ff3e76b6fa232443170c93727bbffa992ed82ec5417c1a3b735bcc1eeec3e61",
+      "minAppVersion": "0.6.0",
+      "name": "GitHub 仓库检索与加速",
+      "description": "输入关键词搜索 GitHub 仓库，或粘贴仓库地址（https、git@、ssh、owner/repo）自动切到仓库详情，列出全部 Release 与资产，一键交给 FluxDown 下载；在「设置」页维护下载前缀（可添加/删除、测速后按延迟排序），单个前缀超过 5 秒无响应自动换下一个。注意：本插件与 GitHub 加速类插件会争用同一批 github.com URL，只能启用其中一个。",
+      "author": "xxscsp",
+      "homepage": "https://github.com/xxscsp/github-helper",
+      "mirrors": [
+        "https://github.com/xxscsp/github-helper/releases/download/v0.2.3/github-helper-0.2.3.fxplug"
+      ],
+      "publishTime": "2026-12-24T02:09:02.000Z",
+      "yanked": "none",
+      "tags": [
+        "resolver",
+        "github",
+        "accelerator",
+        "mirror",
+        "download",
+        "search"
+      ],
+      "permissions": [
+        "tasks",
+        "background"
+      ],
+      "networkHosts": [],
+      "sigScheme": "none",
+      "sigstoreBundleRef": ""
+    },
+    {
+      "pluginId": "duwai@baidu-pan",
+      "version": "0.1.3",
+      "sequence": 56,
+      "contentHash": "sha256:f7fe20be466a86381ab90c4d6c2250998e6b4eb566b63bb303b5e6c728b27647",
+      "minAppVersion": "0.6.10",
+      "name": "百度网盘",
+      "description": "用百度网盘 App 扫码登录，即可把网盘里的文件或文件夹交给 FluxDown 多线程下载。本扩展基于群晖 NAS 协议，开通群晖 NAS 会员（79 元/年）即可享受高速（不限速）下载。安装后请在 FluxDown 左侧活动栏打开「百度网盘」面板使用（扫码登录、浏览、转存、订阅均在此），以免找不到入口。",
+      "author": "libingtong",
+      "homepage": "https://github.com/libingtong/fluxdown-duwai",
+      "mirrors": [
+        "https://github.com/libingtong/fluxdown-duwai/releases/download/v0.1.3/duwai%40baidu-pan-0.1.3.fxplug"
+      ],
+      "publishTime": "2026-12-24T01:55:53.000Z",
       "yanked": "none",
       "tags": [
         "resolver",
